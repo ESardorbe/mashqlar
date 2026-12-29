@@ -1,0 +1,9 @@
+{
+  "name": "kiber-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node tub.js",
+    "test": "node --test"
+  }
+}

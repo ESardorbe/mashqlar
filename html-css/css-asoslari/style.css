@@ -1,0 +1,82 @@
+/* Стиль для тега body */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Стиль для тега header */
+header {
+    background-color: #2e7d32;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Стиль для тега nav */
+nav {
+    background-color: #333;
+    overflow: hidden;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    display: inline-block;
+    width: auto;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+/* Стиль для тега main */
+main {
+    background-color: #f4f4f4;
+    font-size: 18px;
+    padding: 20px;
+}
+
+/* Стиль для тега footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Стиль для тега li */
+li {
+    display: inline-block;
+    width: auto;
+}
+
+/* Стиль для тега h1 */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+}
+
+/* Стиль для тега p */
+p {
+    line-height: 1.6;
+}
+
+nav ul li a[aria-current='page'] {
+    background-color: #555;
+}

@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tests/links.test.js javascript/tub-sonlar/tub.test.js
+      - run: npm ci && npm test
+        working-directory: fullstack/birinchi-server/server
+      - run: npm ci && npm run lint && npm run build
+        working-directory: fullstack/birinchi-server/frontend
